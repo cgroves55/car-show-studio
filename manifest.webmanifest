@@ -1,0 +1,18 @@
+{
+  "name": "Car Show Photo Studio",
+  "short_name": "Car Show Studio",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1219",
+  "theme_color": "#0d1219",
+  "description": "Automotive photo editing and 4x6 print preparation",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
